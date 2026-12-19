@@ -17,5 +17,7 @@ jobs:
           git remote add upstream https://github.com/7Sageer/sublink-worker.git
           git fetch upstream
           git checkout -B main origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git merge upstream/main --no-edit -X theirs
           git push origin main
